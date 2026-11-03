@@ -54,3 +54,10 @@ for (let a = 1; a < numbers.length; a++){
 
 console.log(largest); // Output: 9
 console.log(largest); // Output: -1
+//how to sum arrays
+const sumArray = [2,2,2,2,2,2]
+let sum = 0;
+for (let a = 0; a < sumArray.length; a++){
+    sum += sumArray[a];
+}
+console.log(sum); // Output: 12
